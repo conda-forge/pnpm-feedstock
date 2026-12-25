@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pnpm
-  version: "12.30.1"
+  version: "12.31.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/${{ name }}/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fab45374787cee4a7e26c7e2ec4d4a8ea00d6256e671e5250b2cbb038da50e07
+  sha256: 5b0163792888cbbb9540fce420214e2de4c2f0f7d0293718fa3ca2a356dd8de8
 
 build:
   number: 0
